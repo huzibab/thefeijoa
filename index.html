@@ -1,0 +1,1312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Feijoa — Creativity Without Boundaries | Creative Digital Agency</title>
+  <meta name="description" content="The Feijoa is a full-service creative digital agency combining marketing, design, technology, and storytelling to help brands stand out and grow.">
+  <meta name="theme-color" content="#10251F">
+
+  <!-- Open Graph Metadata -->
+  <meta property="og:title" content="The Feijoa — Creativity Without Boundaries.">
+  <meta property="og:description" content="We bring together strategy, creativity, and technology to help brands stand out, connect with their audiences, and grow in the digital world.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="The Feijoa">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Typography: Manrope, Plus Jakarta Sans & DM Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..500&family=Manrope:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- =========================================================
+       SECTION 1: NAVIGATION BAR
+       ========================================================= -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="The Feijoa — Home">
+        <span class="brand-symbol" aria-hidden="true">
+          <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="22" cy="22" r="20" stroke="currentColor" stroke-opacity="0.25" stroke-width="1.25"/>
+            <g class="brand-symbol-petals" transform="translate(22 22)">
+              <path d="M0 -15 C4.2 -10.5, 4.8 -5.2, 0 -1.8 C-4.8 -5.2, -4.2 -10.5, 0 -15 Z" fill="#C8E69B"/>
+              <path d="M0 -15 C4.2 -10.5, 4.8 -5.2, 0 -1.8 C-4.8 -5.2, -4.2 -10.5, 0 -15 Z" fill="#C8E69B" transform="rotate(72)"/>
+              <path d="M0 -15 C4.2 -10.5, 4.8 -5.2, 0 -1.8 C-4.8 -5.2, -4.2 -10.5, 0 -15 Z" fill="#C8E69B" transform="rotate(144)"/>
+              <path d="M0 -15 C4.2 -10.5, 4.8 -5.2, 0 -1.8 C-4.8 -5.2, -4.2 -10.5, 0 -15 Z" fill="#C8E69B" transform="rotate(216)"/>
+              <path d="M0 -15 C4.2 -10.5, 4.8 -5.2, 0 -1.8 C-4.8 -5.2, -4.2 -10.5, 0 -15 Z" fill="#C8E69B" transform="rotate(288)"/>
+              <circle cx="0" cy="0" r="2.2" fill="currentColor"/>
+            </g>
+          </svg>
+        </span>
+        <span class="brand-wordmark">
+          <span class="brand-name">The Feijoa</span>
+          <span class="brand-sub">Creative Digital Agency</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link is-active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#why-us" class="nav-link">Why Us</a></li>
+          <li><a href="#process" class="nav-link">Our Process</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-lime btn-sm nav-cta">
+          <span>Let's Talk</span>
+          <svg class="btn-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Open navigation menu"
+        >
+          <span class="menu-toggle-line"></span>
+          <span class="menu-toggle-line"></span>
+          <span class="menu-toggle-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer (outside header so fixed positioning always attaches to viewport) -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-inner container">
+      <nav aria-label="Mobile Navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-nav-link"><span>01</span>Home</a></li>
+          <li><a href="#about" class="mobile-nav-link"><span>02</span>About</a></li>
+          <li><a href="#services" class="mobile-nav-link"><span>03</span>Services</a></li>
+          <li><a href="#why-us" class="mobile-nav-link"><span>04</span>Why Us</a></li>
+          <li><a href="#process" class="mobile-nav-link"><span>05</span>Our Process</a></li>
+          <li><a href="#contact" class="mobile-nav-link"><span>06</span>Contact</a></li>
+        </ul>
+      </nav>
+      <div class="mobile-drawer-footer">
+        <a href="#contact" class="btn btn-lime btn-lg mobile-cta">Let's Talk</a>
+        <p class="mobile-tagline">Creativity Without Boundaries.</p>
+      </div>
+    </div>
+  </div>
+
+  <main id="main-content">
+    <!-- =========================================================
+         SECTION 2: HERO
+         ========================================================= -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="hero-ambient" aria-hidden="true">
+        <div class="hero-glow hero-glow-1"></div>
+        <div class="hero-glow hero-glow-2"></div>
+        <div class="hero-grid-lines"></div>
+      </div>
+
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <div class="eyebrow hero-eyebrow reveal-up">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span>Full-Service Creative Digital Agency</span>
+          </div>
+
+          <h1 id="hero-heading" class="hero-title reveal-up">
+            Creativity
+            <span class="hero-title-accent">Without</span>
+            <span class="hero-title-line">
+              Boundaries<span class="title-period">.</span>
+            </span>
+          </h1>
+
+          <p class="hero-subtitle reveal-up">
+            We bring together strategy, creativity, and technology to help brands stand out, connect with their audiences, and grow in the digital world.
+          </p>
+
+          <div class="hero-cta-group reveal-up">
+            <a href="#contact" class="btn btn-lime btn-lg">
+              <span>Let's Work Together</span>
+              <svg class="btn-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <a href="#services" class="btn btn-ghost-light btn-lg">
+              <span>Explore Our Services</span>
+            </a>
+          </div>
+
+          <div class="hero-disciplines reveal-up" aria-label="Core creative pillars">
+            <span class="discipline-chip">Strategy</span>
+            <span class="discipline-sep" aria-hidden="true">/</span>
+            <span class="discipline-chip">Design &amp; Brand</span>
+            <span class="discipline-sep" aria-hidden="true">/</span>
+            <span class="discipline-chip">Web &amp; Tech</span>
+            <span class="discipline-sep" aria-hidden="true">/</span>
+            <span class="discipline-chip">Motion &amp; Story</span>
+          </div>
+        </div>
+
+        <!-- Abstract Five-Part Radial Composition Inspired by Feijoa Geometry -->
+        <div class="hero-visual" aria-hidden="true">
+          <div class="feijoa-sculpture" id="hero-sculpture">
+            <svg class="sculpture-svg" viewBox="0 0 540 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <radialGradient id="heroCoreGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0%" stop-color="#C8E69B" stop-opacity="0.32"/>
+                  <stop offset="65%" stop-color="#18332D" stop-opacity="0.15"/>
+                  <stop offset="100%" stop-color="#10251F" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="petalGrad" x1="0" y1="-165" x2="0" y2="-16" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#C8E69B" stop-opacity="0.95"/>
+                  <stop offset="55%" stop-color="#A7B99C" stop-opacity="0.35"/>
+                  <stop offset="100%" stop-color="#18332D" stop-opacity="0.1"/>
+                </linearGradient>
+                <linearGradient id="petalStroke" x1="0" y1="-175" x2="0" y2="0" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#C8E69B"/>
+                  <stop offset="100%" stop-color="#A7B99C" stop-opacity="0.25"/>
+                </linearGradient>
+              </defs>
+
+              <!-- Soft ambient core -->
+              <circle cx="270" cy="270" r="245" fill="url(#heroCoreGlow)"/>
+
+              <!-- Outer architectural dashed ring -->
+              <g class="ring-outer">
+                <circle cx="270" cy="270" r="236" stroke="#A7B99C" stroke-opacity="0.24" stroke-width="1" stroke-dasharray="4 10"/>
+                <circle cx="270" cy="34" r="4" fill="#C8E69B"/>
+                <circle cx="270" cy="506" r="3" fill="#A7B99C" fill-opacity="0.6"/>
+              </g>
+
+              <!-- Counter-rotating orbital ring -->
+              <g class="ring-mid">
+                <circle cx="270" cy="270" r="196" stroke="#C8E69B" stroke-opacity="0.28" stroke-width="1.25"/>
+                <path d="M270 74 A196 196 0 0 1 456 210" stroke="#C8E69B" stroke-width="2" stroke-linecap="round"/>
+                <path d="M270 466 A196 196 0 0 1 84 330" stroke="#F5F3EA" stroke-opacity="0.45" stroke-width="1.5" stroke-linecap="round"/>
+              </g>
+
+              <!-- Organic geometric boundary ring -->
+              <circle cx="270" cy="270" r="154" stroke="#F5F3EA" stroke-opacity="0.12" stroke-width="1"/>
+
+              <!-- Five-Part Radial Star-Chamber Geometry -->
+              <g class="radial-petals" transform="translate(270 270)">
+                <!-- Axis guide lines at 72 degree intervals -->
+                <line x1="0" y1="0" x2="0" y2="-212" stroke="#A7B99C" stroke-opacity="0.2" stroke-width="1"/>
+                <line x1="0" y1="0" x2="0" y2="-212" stroke="#A7B99C" stroke-opacity="0.2" stroke-width="1" transform="rotate(72)"/>
+                <line x1="0" y1="0" x2="0" y2="-212" stroke="#A7B99C" stroke-opacity="0.2" stroke-width="1" transform="rotate(144)"/>
+                <line x1="0" y1="0" x2="0" y2="-212" stroke="#A7B99C" stroke-opacity="0.2" stroke-width="1" transform="rotate(216)"/>
+                <line x1="0" y1="0" x2="0" y2="-212" stroke="#A7B99C" stroke-opacity="0.2" stroke-width="1" transform="rotate(288)"/>
+
+                <!-- Sculpted 5-fold chambers -->
+                <g class="petal-set">
+                  <g transform="rotate(0)">
+                    <path d="M0 -166 C48 -122, 56 -56, 0 -18 C-56 -56, -48 -122, 0 -166 Z" fill="url(#petalGrad)" stroke="url(#petalStroke)" stroke-width="1.4"/>
+                    <path d="M0 -128 C24 -98, 26 -54, 0 -28 C-26 -54, -24 -98, 0 -128 Z" stroke="#F5F3EA" stroke-opacity="0.32" stroke-width="1"/>
+                    <circle cx="0" cy="-94" r="3.5" fill="#C8E69B"/>
+                  </g>
+                  <g transform="rotate(72)">
+                    <path d="M0 -166 C48 -122, 56 -56, 0 -18 C-56 -56, -48 -122, 0 -166 Z" fill="url(#petalGrad)" stroke="url(#petalStroke)" stroke-width="1.4"/>
+                    <path d="M0 -128 C24 -98, 26 -54, 0 -28 C-26 -54, -24 -98, 0 -128 Z" stroke="#F5F3EA" stroke-opacity="0.32" stroke-width="1"/>
+                    <circle cx="0" cy="-94" r="3.5" fill="#C8E69B"/>
+                  </g>
+                  <g transform="rotate(144)">
+                    <path d="M0 -166 C48 -122, 56 -56, 0 -18 C-56 -56, -48 -122, 0 -166 Z" fill="url(#petalGrad)" stroke="url(#petalStroke)" stroke-width="1.4"/>
+                    <path d="M0 -128 C24 -98, 26 -54, 0 -28 C-26 -54, -24 -98, 0 -128 Z" stroke="#F5F3EA" stroke-opacity="0.32" stroke-width="1"/>
+                    <circle cx="0" cy="-94" r="3.5" fill="#C8E69B"/>
+                  </g>
+                  <g transform="rotate(216)">
+                    <path d="M0 -166 C48 -122, 56 -56, 0 -18 C-56 -56, -48 -122, 0 -166 Z" fill="url(#petalGrad)" stroke="url(#petalStroke)" stroke-width="1.4"/>
+                    <path d="M0 -128 C24 -98, 26 -54, 0 -28 C-26 -54, -24 -98, 0 -128 Z" stroke="#F5F3EA" stroke-opacity="0.32" stroke-width="1"/>
+                    <circle cx="0" cy="-94" r="3.5" fill="#C8E69B"/>
+                  </g>
+                  <g transform="rotate(288)">
+                    <path d="M0 -166 C48 -122, 56 -56, 0 -18 C-56 -56, -48 -122, 0 -166 Z" fill="url(#petalGrad)" stroke="url(#petalStroke)" stroke-width="1.4"/>
+                    <path d="M0 -128 C24 -98, 26 -54, 0 -28 C-26 -54, -24 -98, 0 -128 Z" stroke="#F5F3EA" stroke-opacity="0.32" stroke-width="1"/>
+                    <circle cx="0" cy="-94" r="3.5" fill="#C8E69B"/>
+                  </g>
+                </g>
+
+                <!-- Inner geometric pentagon & nucleus -->
+                <polygon points="0,-32 30,-10 19,26 -19,26 -30,-10" stroke="#C8E69B" stroke-opacity="0.55" stroke-width="1.25" fill="#10251F" fill-opacity="0.85"/>
+                <circle cx="0" cy="0" r="10" fill="#C8E69B"/>
+                <circle cx="0" cy="0" r="4" fill="#10251F"/>
+              </g>
+            </svg>
+
+            <!-- Floating editorial labels around the symbol -->
+            <div class="sculpture-tag sculpture-tag-1">
+              <span class="tag-code">01</span>
+              <span>Strategy</span>
+            </div>
+            <div class="sculpture-tag sculpture-tag-2">
+              <span class="tag-code">02</span>
+              <span>Design</span>
+            </div>
+            <div class="sculpture-tag sculpture-tag-3">
+              <span class="tag-code">03</span>
+              <span>Technology</span>
+            </div>
+            <div class="sculpture-tag sculpture-tag-4">
+              <span class="tag-code">04</span>
+              <span>Motion</span>
+            </div>
+            <div class="sculpture-tag sculpture-tag-5">
+              <span class="tag-code">05</span>
+              <span>Storytelling</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll to About section">
+        <span class="scroll-cue-text">Scroll</span>
+        <span class="scroll-cue-line" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- =========================================================
+         SECTION 3: ABOUT THE FEIJOA
+         ========================================================= -->
+    <section class="section section-light about-section" id="about" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="about-header-grid">
+          <div class="about-title-col reveal-up">
+            <span class="section-label">About The Feijoa</span>
+            <h2 id="about-heading" class="section-title">
+              Not Your Ordinary Creative Agency.
+            </h2>
+          </div>
+
+          <div class="about-narrative-col reveal-up">
+            <p class="lead-paragraph">
+              The Feijoa is a creative digital agency built around fresh thinking, unconventional ideas, and meaningful digital experiences.
+            </p>
+            <p>
+              We bring together marketing, design, technology, and storytelling to help businesses build stronger brands and establish meaningful connections with their audiences.
+            </p>
+            <p>
+              From the first idea to the final execution, we turn possibilities into impactful digital experiences.
+            </p>
+            <p class="manifesto-line">
+              We believe creativity has no boundaries, and neither should the possibilities for your brand.
+            </p>
+          </div>
+        </div>
+
+        <!-- Brand Story Spotlight + Three Visual Content Blocks -->
+        <div class="about-editorial-grid">
+          <!-- Brand Story Card (Feijoa Inspiration) -->
+          <article class="brand-story-card reveal-up">
+            <div class="story-geometry" aria-hidden="true">
+              <svg viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="90" cy="90" r="80" stroke="#C8E69B" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="3 5"/>
+                <circle cx="90" cy="90" r="58" stroke="#A7B99C" stroke-opacity="0.45" stroke-width="1"/>
+                <g transform="translate(90 90)">
+                  <path d="M0 -50 C14 -36, 16 -17, 0 -6 C-16 -17, -14 -36, 0 -50 Z" fill="#C8E69B" fill-opacity="0.22" stroke="#C8E69B" stroke-width="1.2"/>
+                  <path d="M0 -50 C14 -36, 16 -17, 0 -6 C-16 -17, -14 -36, 0 -50 Z" fill="#C8E69B" fill-opacity="0.22" stroke="#C8E69B" stroke-width="1.2" transform="rotate(72)"/>
+                  <path d="M0 -50 C14 -36, 16 -17, 0 -6 C-16 -17, -14 -36, 0 -50 Z" fill="#C8E69B" fill-opacity="0.22" stroke="#C8E69B" stroke-width="1.2" transform="rotate(144)"/>
+                  <path d="M0 -50 C14 -36, 16 -17, 0 -6 C-16 -17, -14 -36, 0 -50 Z" fill="#C8E69B" fill-opacity="0.22" stroke="#C8E69B" stroke-width="1.2" transform="rotate(216)"/>
+                  <path d="M0 -50 C14 -36, 16 -17, 0 -6 C-16 -17, -14 -36, 0 -50 Z" fill="#C8E69B" fill-opacity="0.22" stroke="#C8E69B" stroke-width="1.2" transform="rotate(288)"/>
+                  <circle cx="0" cy="0" r="4" fill="#F5F3EA"/>
+                </g>
+              </svg>
+            </div>
+            <div class="story-content">
+              <span class="story-kicker">The Name &amp; The Mark</span>
+              <h3 class="story-heading">Why “The Feijoa”?</h3>
+              <p>
+                Feijoa is an uncommon exotic fruit known for its refreshing character and a distinctive internal five-part radial star pattern. To us, it represents what great brand work should be: unexpected on the outside, intricately structured within, and impossible to mistake for anything ordinary.
+              </p>
+              <p class="story-quote">“Creativity Without Boundaries.”</p>
+            </div>
+          </article>
+
+          <!-- Three Visual Content Blocks -->
+          <div class="about-pillars">
+            <article class="about-pillar reveal-up">
+              <div class="pillar-top">
+                <span class="pillar-index">01</span>
+                <svg class="pillar-icon" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                  <circle cx="13" cy="18" r="8" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="23" cy="18" r="8" stroke="currentColor" stroke-width="1.5"/>
+                  <circle cx="18" cy="18" r="2.2" fill="#18332D"/>
+                </svg>
+              </div>
+              <h3 class="pillar-title">Who We Are</h3>
+              <p class="pillar-text">
+                A multidisciplinary creative team bringing different skills and perspectives together.
+              </p>
+            </article>
+
+            <article class="about-pillar reveal-up">
+              <div class="pillar-top">
+                <span class="pillar-index">02</span>
+                <svg class="pillar-icon" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                  <g transform="translate(18 18)">
+                    <path d="M0 -12 L3 -3 L12 0 L3 3 L0 12 L-3 3 L-12 0 L-3 -3 Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+                    <circle cx="0" cy="0" r="2" fill="#18332D"/>
+                  </g>
+                </svg>
+              </div>
+              <h3 class="pillar-title">What We Believe</h3>
+              <p class="pillar-text">
+                Creativity, innovation, collaboration, and thoughtful execution.
+              </p>
+            </article>
+
+            <article class="about-pillar reveal-up">
+              <div class="pillar-top">
+                <span class="pillar-index">03</span>
+                <svg class="pillar-icon" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                  <rect x="6" y="6" width="24" height="24" rx="12" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 3"/>
+                  <path d="M12 22L23 11M23 11H15M23 11V19" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3 class="pillar-title">Our Approach</h3>
+              <p class="pillar-text">
+                Understanding business objectives and turning them into effective creative solutions.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 4: OUR SERVICES
+         ========================================================= -->
+    <section class="section section-dark services-section" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header-split reveal-up">
+          <div>
+            <span class="section-label section-label-lime">Our Services</span>
+            <h2 id="services-heading" class="section-title section-title-light">
+              Creative Solutions. Endless Possibilities.
+            </h2>
+          </div>
+          <div class="section-header-copy">
+            <p class="section-intro-light">
+              From building your digital presence to creating compelling visual experiences, we bring the skills and creativity your brand needs under one roof.
+            </p>
+            <!-- Quick Discipline Jump Pills -->
+            <div class="service-jump-bar" role="navigation" aria-label="Jump to service category">
+              <a href="#service-01" class="jump-pill">01 Marketing</a>
+              <a href="#service-02" class="jump-pill">02 Web &amp; UX</a>
+              <a href="#service-03" class="jump-pill">03 Branding</a>
+              <a href="#service-04" class="jump-pill">04 Video &amp; 3D</a>
+              <a href="#service-05" class="jump-pill">05 Content</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Asymmetrical Creative Service Layout -->
+        <div class="services-bento">
+          <!-- 01. Digital Marketing (Wide Feature Panel) -->
+          <article class="service-panel service-panel-marketing reveal-up" id="service-01">
+            <div class="service-panel-header">
+              <div class="service-meta">
+                <span class="service-number">01</span>
+                <span class="service-tag">Growth &amp; Reach</span>
+              </div>
+              <div class="service-illustration" aria-hidden="true">
+                <svg viewBox="0 0 96 96" fill="none">
+                  <circle cx="48" cy="48" r="38" stroke="#C8E69B" stroke-opacity="0.25" stroke-width="1"/>
+                  <circle cx="48" cy="48" r="24" stroke="#C8E69B" stroke-opacity="0.5" stroke-width="1.25" stroke-dasharray="4 4"/>
+                  <path d="M48 48 L74 22" stroke="#C8E69B" stroke-width="1.75" stroke-linecap="round"/>
+                  <circle cx="74" cy="22" r="4" fill="#C8E69B"/>
+                  <circle cx="48" cy="48" r="5" fill="#F5F3EA"/>
+                </svg>
+              </div>
+            </div>
+
+            <div class="service-body">
+              <h3 class="service-title">Digital Marketing</h3>
+              <p class="service-desc">
+                Audience-first growth systems uniting organic social presence, targeted paid acquisition, and search visibility.
+              </p>
+
+              <ul class="service-list">
+                <li>Social Media Marketing and Management</li>
+                <li>Social Media Strategy</li>
+                <li>Paid Advertising Campaigns</li>
+                <li>Facebook and Instagram Advertising</li>
+                <li>LinkedIn Marketing</li>
+                <li>SEO</li>
+                <li>Brand Awareness Campaigns</li>
+              </ul>
+            </div>
+
+            <div class="service-expandable">
+              <button
+                type="button"
+                class="service-details-toggle"
+                aria-expanded="false"
+                aria-controls="service-detail-01"
+              >
+                <span>How we approach this</span>
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <div class="service-detail-panel" id="service-detail-01" hidden>
+                <p>
+                  We pair sharp creative messaging with channel-specific targeting—aligning social calendars, paid funnels, and organic search so every impression builds measurable brand momentum.
+                </p>
+              </div>
+            </div>
+
+            <div class="service-footer">
+              <a href="#contact" class="service-cta" data-select-service="Digital Marketing">
+                <span>Explore Services</span>
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 02. Web & Digital Experiences (Warm Off-White Contrast Panel) -->
+          <article class="service-panel service-panel-web reveal-up" id="service-02">
+            <div class="service-panel-header">
+              <div class="service-meta">
+                <span class="service-number">02</span>
+                <span class="service-tag">Architecture &amp; Code</span>
+              </div>
+              <div class="service-illustration" aria-hidden="true">
+                <svg viewBox="0 0 96 96" fill="none">
+                  <rect x="14" y="20" width="68" height="56" rx="8" stroke="#18332D" stroke-width="1.5"/>
+                  <line x1="14" y1="34" x2="82" y2="34" stroke="#18332D" stroke-opacity="0.35" stroke-width="1.25"/>
+                  <rect x="24" y="44" width="24" height="22" rx="4" fill="#C8E69B" stroke="#18332D" stroke-width="1.25"/>
+                  <line x1="56" y1="47" x2="72" y2="47" stroke="#18332D" stroke-width="1.5" stroke-linecap="round"/>
+                  <line x1="56" y1="55" x2="68" y2="55" stroke="#18332D" stroke-opacity="0.5" stroke-width="1.5" stroke-linecap="round"/>
+                  <line x1="56" y1="63" x2="72" y2="63" stroke="#18332D" stroke-opacity="0.5" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+              </div>
+            </div>
+
+            <div class="service-body">
+              <h3 class="service-title">Web &amp; Digital Experiences</h3>
+              <p class="service-desc">
+                Custom, responsive, and conversion-focused web interfaces crafted for speed, clarity, and memorable interaction.
+              </p>
+
+              <ul class="service-list">
+                <li>Website Development</li>
+                <li>Business Websites</li>
+                <li>Landing Pages</li>
+                <li>E-commerce Websites</li>
+                <li>UI/UX Design</li>
+                <li>Website Maintenance</li>
+              </ul>
+            </div>
+
+            <div class="service-expandable">
+              <button
+                type="button"
+                class="service-details-toggle"
+                aria-expanded="false"
+                aria-controls="service-detail-02"
+              >
+                <span>How we approach this</span>
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <div class="service-detail-panel" id="service-detail-02" hidden>
+                <p>
+                  Every site is designed from user journeys outward—combining intuitive wireframes, bespoke visual systems, clean front-end engineering, and reliable ongoing care.
+                </p>
+              </div>
+            </div>
+
+            <div class="service-footer">
+              <a href="#contact" class="service-cta" data-select-service="Web & Digital Experiences">
+                <span>Explore Services</span>
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 03. Creative Design & Branding (Fresh Lime Accent Panel) -->
+          <article class="service-panel service-panel-branding reveal-up" id="service-03">
+            <div class="service-panel-header">
+              <div class="service-meta">
+                <span class="service-number">03</span>
+                <span class="service-tag">Identity &amp; Visual Craft</span>
+              </div>
+              <div class="service-illustration" aria-hidden="true">
+                <svg viewBox="0 0 96 96" fill="none">
+                  <g transform="translate(48 48)">
+                    <path d="M0 -30 C8 -21, 9 -10, 0 -3 C-9 -10, -8 -21, 0 -30 Z" fill="#18332D"/>
+                    <path d="M0 -30 C8 -21, 9 -10, 0 -3 C-9 -10, -8 -21, 0 -30 Z" fill="#18332D" fill-opacity="0.7" transform="rotate(72)"/>
+                    <path d="M0 -30 C8 -21, 9 -10, 0 -3 C-9 -10, -8 -21, 0 -30 Z" fill="#18332D" fill-opacity="0.45" transform="rotate(144)"/>
+                    <path d="M0 -30 C8 -21, 9 -10, 0 -3 C-9 -10, -8 -21, 0 -30 Z" fill="#18332D" fill-opacity="0.7" transform="rotate(216)"/>
+                    <path d="M0 -30 C8 -21, 9 -10, 0 -3 C-9 -10, -8 -21, 0 -30 Z" fill="#18332D" fill-opacity="0.45" transform="rotate(288)"/>
+                    <circle cx="0" cy="0" r="3.5" fill="#F5F3EA"/>
+                  </g>
+                </svg>
+              </div>
+            </div>
+
+            <div class="service-body">
+              <h3 class="service-title">Creative Design &amp; Branding</h3>
+              <p class="service-desc">
+                Distinctive visual identities, art direction, and design systems built to make your brand unmistakable across every touchpoint.
+              </p>
+
+              <ul class="service-list">
+                <li>Graphic Design</li>
+                <li>Brand Identity Design</li>
+                <li>Logo Design</li>
+                <li>Social Media Creatives</li>
+                <li>Marketing Materials</li>
+                <li>Creative Direction</li>
+              </ul>
+            </div>
+
+            <div class="service-expandable">
+              <button
+                type="button"
+                class="service-details-toggle"
+                aria-expanded="false"
+                aria-controls="service-detail-03"
+              >
+                <span>How we approach this</span>
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <div class="service-detail-panel" id="service-detail-03" hidden>
+                <p>
+                  We translate brand positioning into cohesive marks, typography, color worlds, and versatile campaign assets that hold their integrity from billboards to mobile screens.
+                </p>
+              </div>
+            </div>
+
+            <div class="service-footer">
+              <a href="#contact" class="service-cta" data-select-service="Creative Design & Branding">
+                <span>Explore Services</span>
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 04. Video & Motion Production (Deep Botanical Panel) -->
+          <article class="service-panel service-panel-motion reveal-up" id="service-04">
+            <div class="service-panel-header">
+              <div class="service-meta">
+                <span class="service-number">04</span>
+                <span class="service-tag">Kinetic &amp; 3D Studio</span>
+              </div>
+              <div class="service-illustration" aria-hidden="true">
+                <svg viewBox="0 0 96 96" fill="none">
+                  <rect x="14" y="24" width="48" height="48" rx="10" stroke="#A7B99C" stroke-opacity="0.55" stroke-width="1.25"/>
+                  <rect x="26" y="18" width="48" height="48" rx="10" stroke="#C8E69B" stroke-width="1.5" fill="#10251F" fill-opacity="0.6"/>
+                  <path d="M45 34 L59 42 L45 50 Z" fill="#C8E69B"/>
+                  <line x1="20" y1="78" x2="76" y2="78" stroke="#C8E69B" stroke-opacity="0.4" stroke-width="1.5" stroke-linecap="round"/>
+                  <circle cx="42" cy="78" r="3" fill="#C8E69B"/>
+                </svg>
+              </div>
+            </div>
+
+            <div class="service-body">
+              <h3 class="service-title">Video &amp; Motion Production</h3>
+              <p class="service-desc">
+                Dynamic storytelling in motion—from crisp short-form edits and 2D explainers to 3D modeling and visual choreography.
+              </p>
+
+              <ul class="service-list">
+                <li>Video Editing</li>
+                <li>Promotional Videos</li>
+                <li>2D Animation</li>
+                <li>3D Modeling</li>
+                <li>3D Visualization</li>
+                <li>Motion Graphics</li>
+                <li>Explainer Videos</li>
+                <li>Short-form Video Content</li>
+              </ul>
+            </div>
+
+            <div class="service-expandable">
+              <button
+                type="button"
+                class="service-details-toggle"
+                aria-expanded="false"
+                aria-controls="service-detail-04"
+              >
+                <span>How we approach this</span>
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <div class="service-detail-panel" id="service-detail-04" hidden>
+                <p>
+                  We pace every frame for attention and clarity—pairing editorial cuts, dimensional 3D renders, and fluid kinetic typography tailored for campaigns, launches, and social feeds.
+                </p>
+              </div>
+            </div>
+
+            <div class="service-footer">
+              <a href="#contact" class="service-cta" data-select-service="Video & Motion Production">
+                <span>Explore Services</span>
+                <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </a>
+            </div>
+          </article>
+
+          <!-- 05. Content & Communication (Panoramic Editorial Strip) -->
+          <article class="service-panel service-panel-content reveal-up" id="service-05">
+            <div class="service-content-grid">
+              <div class="service-content-lead">
+                <div class="service-meta">
+                  <span class="service-number">05</span>
+                  <span class="service-tag">Voice &amp; Narrative</span>
+                </div>
+                <h3 class="service-title">Content &amp; Communication</h3>
+                <p class="service-desc">
+                  Purposeful brand voices, conversion-aware copywriting, and strategic storytelling that turns attention into genuine connection.
+                </p>
+                <div class="service-expandable">
+                  <button
+                    type="button"
+                    class="service-details-toggle"
+                    aria-expanded="false"
+                    aria-controls="service-detail-05"
+                  >
+                    <span>How we approach this</span>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                      <path d="M4 6L8 10L12 6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </button>
+                  <div class="service-detail-panel" id="service-detail-05" hidden>
+                    <p>
+                      Great design needs words with equal intention. We craft clear, human narratives backed by editorial structure and search insight so your message resonates everywhere it appears.
+                    </p>
+                  </div>
+                </div>
+                <div class="service-footer">
+                  <a href="#contact" class="service-cta" data-select-service="Content & Communication">
+                    <span>Explore Services</span>
+                    <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                      <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                  </a>
+                </div>
+              </div>
+
+              <div class="service-content-list-wrap">
+                <ul class="service-list service-list-columns">
+                  <li>Content Strategy</li>
+                  <li>Blog Writing</li>
+                  <li>Website Copywriting</li>
+                  <li>SEO Content Writing</li>
+                  <li>Social Media Copywriting</li>
+                  <li>Creative Storytelling</li>
+                </ul>
+              </div>
+
+              <div class="service-illustration service-illustration-wide" aria-hidden="true">
+                <svg viewBox="0 0 140 110" fill="none">
+                  <path d="M18 24 H114" stroke="#C8E69B" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M18 44 H92" stroke="#F5F3EA" stroke-opacity="0.65" stroke-width="1.5" stroke-linecap="round"/>
+                  <path d="M18 64 H106" stroke="#A7B99C" stroke-opacity="0.55" stroke-width="1.5" stroke-linecap="round"/>
+                  <path d="M18 84 H72" stroke="#A7B99C" stroke-opacity="0.35" stroke-width="1.5" stroke-linecap="round"/>
+                  <circle cx="116" cy="78" r="14" stroke="#C8E69B" stroke-width="1.25" stroke-dasharray="3 3"/>
+                  <circle cx="116" cy="78" r="4" fill="#C8E69B"/>
+                </svg>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 5: WHY CHOOSE US?
+         ========================================================= -->
+    <section class="section section-light why-section" id="why-us" aria-labelledby="why-heading">
+      <div class="container why-layout">
+        <div class="why-sticky-col reveal-up">
+          <span class="section-label">Why Choose Us</span>
+          <h2 id="why-heading" class="section-title">
+            Why Work With Us?
+          </h2>
+          <p class="why-lead">
+            Creativity works best when original thinking and disciplined execution move together. Here is what defines a partnership with The Feijoa.
+          </p>
+
+          <!-- Abstract Five-Part Compass Motif -->
+          <div class="why-compass" aria-hidden="true">
+            <svg viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="110" cy="110" r="96" stroke="#18332D" stroke-opacity="0.16" stroke-width="1"/>
+              <circle cx="110" cy="110" r="68" stroke="#18332D" stroke-opacity="0.24" stroke-width="1" stroke-dasharray="4 6"/>
+              <g transform="translate(110 110)">
+                <g class="compass-rotor">
+                  <path d="M0 -64 C16 -46, 18 -20, 0 -6 C-18 -20, -16 -46, 0 -64 Z" fill="#C8E69B" stroke="#18332D" stroke-width="1.2"/>
+                  <path d="M0 -64 C16 -46, 18 -20, 0 -6 C-18 -20, -16 -46, 0 -64 Z" fill="#18332D" fill-opacity="0.08" stroke="#18332D" stroke-width="1.2" transform="rotate(72)"/>
+                  <path d="M0 -64 C16 -46, 18 -20, 0 -6 C-18 -20, -16 -46, 0 -64 Z" fill="#18332D" fill-opacity="0.08" stroke="#18332D" stroke-width="1.2" transform="rotate(144)"/>
+                  <path d="M0 -64 C16 -46, 18 -20, 0 -6 C-18 -20, -16 -46, 0 -64 Z" fill="#18332D" fill-opacity="0.08" stroke="#18332D" stroke-width="1.2" transform="rotate(216)"/>
+                  <path d="M0 -64 C16 -46, 18 -20, 0 -6 C-18 -20, -16 -46, 0 -64 Z" fill="#18332D" fill-opacity="0.08" stroke="#18332D" stroke-width="1.2" transform="rotate(288)"/>
+                  <circle cx="0" cy="0" r="5" fill="#18332D"/>
+                </g>
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <div class="why-grid">
+          <article class="why-card reveal-up">
+            <span class="why-number">01</span>
+            <h3 class="why-title">Creativity Without Limits</h3>
+            <p class="why-text">
+              We approach every project with fresh perspectives and unconventional ideas.
+            </p>
+          </article>
+
+          <article class="why-card reveal-up">
+            <span class="why-number">02</span>
+            <h3 class="why-title">Multiple Disciplines, One Creative Partner</h3>
+            <p class="why-text">
+              From digital marketing and branding to development and video production, we bring different capabilities together.
+            </p>
+          </article>
+
+          <article class="why-card reveal-up">
+            <span class="why-number">03</span>
+            <h3 class="why-title">Strategy Before Execution</h3>
+            <p class="why-text">
+              We understand your business objectives before recommending creative solutions.
+            </p>
+          </article>
+
+          <article class="why-card reveal-up">
+            <span class="why-number">04</span>
+            <h3 class="why-title">Collaboration That Matters</h3>
+            <p class="why-text">
+              We believe in transparent communication and working closely with clients.
+            </p>
+          </article>
+
+          <article class="why-card reveal-up">
+            <span class="why-number">05</span>
+            <h3 class="why-title">Quality in Every Detail</h3>
+            <p class="why-text">
+              We focus on thoughtful execution, consistency, and attention to detail.
+            </p>
+          </article>
+
+          <article class="why-card reveal-up">
+            <span class="why-number">06</span>
+            <h3 class="why-title">Solutions Built Around You</h3>
+            <p class="why-text">
+              Every business is different. We create solutions according to your goals and requirements.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 6: OUR PROCESS
+         ========================================================= -->
+    <section class="section section-botanical process-section" id="process" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="process-header reveal-up">
+          <div>
+            <span class="section-label section-label-lime">Our Process</span>
+            <h2 id="process-heading" class="section-title section-title-light">
+              Good Ideas Deserve Great Execution.
+            </h2>
+          </div>
+          <p class="section-intro-light">
+            A clear, collaborative five-stage rhythm built to take your project from early insight to confident delivery.
+          </p>
+        </div>
+
+        <!-- Connected Interactive Five-Step Timeline -->
+        <div class="process-timeline" id="process-timeline">
+          <div class="process-track" aria-hidden="true">
+            <div class="process-track-progress" id="process-progress"></div>
+          </div>
+
+          <div class="process-steps" role="list">
+            <button type="button" class="process-step is-active reveal-up" role="listitem" data-step="0" aria-pressed="true">
+              <div class="step-node">
+                <span class="step-num">01</span>
+              </div>
+              <div class="step-card">
+                <h3 class="step-title">Discover</h3>
+                <p class="step-desc">
+                  We understand your business, audience, challenges, and objectives.
+                </p>
+              </div>
+            </button>
+
+            <button type="button" class="process-step reveal-up" role="listitem" data-step="1" aria-pressed="false">
+              <div class="step-node">
+                <span class="step-num">02</span>
+              </div>
+              <div class="step-card">
+                <h3 class="step-title">Strategize</h3>
+                <p class="step-desc">
+                  We develop a suitable strategy and project roadmap.
+                </p>
+              </div>
+            </button>
+
+            <button type="button" class="process-step reveal-up" role="listitem" data-step="2" aria-pressed="false">
+              <div class="step-node">
+                <span class="step-num">03</span>
+              </div>
+              <div class="step-card">
+                <h3 class="step-title">Create</h3>
+                <p class="step-desc">
+                  We turn ideas into designs, campaigns, content, and digital experiences.
+                </p>
+              </div>
+            </button>
+
+            <button type="button" class="process-step reveal-up" role="listitem" data-step="3" aria-pressed="false">
+              <div class="step-node">
+                <span class="step-num">04</span>
+              </div>
+              <div class="step-card">
+                <h3 class="step-title">Refine</h3>
+                <p class="step-desc">
+                  We review, test, and improve our work.
+                </p>
+              </div>
+            </button>
+
+            <button type="button" class="process-step reveal-up" role="listitem" data-step="4" aria-pressed="false">
+              <div class="step-node">
+                <span class="step-num">05</span>
+              </div>
+              <div class="step-card">
+                <h3 class="step-title">Deliver</h3>
+                <p class="step-desc">
+                  We deliver the final project and provide ongoing support where agreed.
+                </p>
+              </div>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 7: CALL TO ACTION
+         ========================================================= -->
+    <section class="section cta-banner-section" id="cta" aria-labelledby="cta-heading">
+      <div class="cta-radial-bg" aria-hidden="true">
+        <svg viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="300" cy="300" r="280" stroke="#C8E69B" stroke-opacity="0.16" stroke-width="1"/>
+          <circle cx="300" cy="300" r="210" stroke="#C8E69B" stroke-opacity="0.12" stroke-width="1" stroke-dasharray="5 9"/>
+          <g transform="translate(300 300)">
+            <path d="M0 -240 C58 -175, 68 -80, 0 -22 C-68 -80, -58 -175, 0 -240 Z" stroke="#C8E69B" stroke-opacity="0.22" stroke-width="1.5"/>
+            <path d="M0 -240 C58 -175, 68 -80, 0 -22 C-68 -80, -58 -175, 0 -240 Z" stroke="#C8E69B" stroke-opacity="0.22" stroke-width="1.5" transform="rotate(72)"/>
+            <path d="M0 -240 C58 -175, 68 -80, 0 -22 C-68 -80, -58 -175, 0 -240 Z" stroke="#C8E69B" stroke-opacity="0.22" stroke-width="1.5" transform="rotate(144)"/>
+            <path d="M0 -240 C58 -175, 68 -80, 0 -22 C-68 -80, -58 -175, 0 -240 Z" stroke="#C8E69B" stroke-opacity="0.22" stroke-width="1.5" transform="rotate(216)"/>
+            <path d="M0 -240 C58 -175, 68 -80, 0 -22 C-68 -80, -58 -175, 0 -240 Z" stroke="#C8E69B" stroke-opacity="0.22" stroke-width="1.5" transform="rotate(288)"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="container cta-inner reveal-up">
+        <span class="section-label section-label-lime">Start Something Remarkable</span>
+        <h2 id="cta-heading" class="cta-heading">
+          Ready to Think Beyond Ordinary?
+        </h2>
+        <p class="cta-supporting">
+          Have an idea, a challenge, or a vision for your brand? Let's turn it into something remarkable.
+        </p>
+        <a href="#contact" class="btn btn-lime btn-xl">
+          <span>Let's Create Something Different.</span>
+          <svg class="btn-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         SECTION 8: CONTACT
+         ========================================================= -->
+    <section class="section section-light contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <!-- Left Column: Intro & Editable Placeholder Contact Details -->
+        <div class="contact-info-col reveal-up">
+          <span class="section-label">Start a Conversation</span>
+          <h2 id="contact-heading" class="section-title">
+            Let's Bring Your Ideas to Life.
+          </h2>
+          <p class="contact-lead">
+            Tell us a little about your project, and let's explore how The Feijoa can help.
+          </p>
+
+          <div class="contact-details-card">
+            <h3 class="contact-card-title">Direct Contact</h3>
+            <p class="contact-card-note">
+              Placeholder contact details — ready to update with your final agency channels.
+            </p>
+
+            <dl class="contact-meta-list">
+              <div class="contact-meta-item">
+                <dt>Email</dt>
+                <dd><a href="mailto:hello@thefeijoa.example">hello@thefeijoa.example</a></dd>
+              </div>
+              <div class="contact-meta-item">
+                <dt>Phone</dt>
+                <dd><a href="tel:+10000000000">+1 (000) 000-0000</a></dd>
+              </div>
+              <div class="contact-meta-item">
+                <dt>Studio</dt>
+                <dd>City, Country (Remote &amp; International)</dd>
+              </div>
+              <div class="contact-meta-item">
+                <dt>Hours</dt>
+                <dd>Monday – Friday, 9:00 AM – 6:00 PM</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+
+        <!-- Right Column: Frontend Project Inquiry Form (PHP-ready structure) -->
+        <div class="contact-form-col reveal-up">
+          <!--
+            BACKEND INTEGRATION NOTE:
+            To connect this form to a PHP endpoint in Phase 2, set action="contact.php" method="POST"
+            and configure the submission handler in script.js.
+          -->
+          <form
+            id="project-inquiry-form"
+            class="inquiry-form"
+            action="#contact"
+            method="post"
+            data-backend-ready="contact.php"
+            novalidate
+          >
+            <div class="form-row">
+              <div class="form-field">
+                <label for="full_name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="full_name"
+                  name="full_name"
+                  placeholder="Alex Morgan"
+                  autocomplete="name"
+                  required
+                >
+                <span class="field-error" id="error-full_name" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="company_name">Business / Company Name</label>
+                <input
+                  type="text"
+                  id="company_name"
+                  name="company_name"
+                  placeholder="Your Brand or Organization"
+                  autocomplete="organization"
+                >
+                <span class="field-error" id="error-company_name" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="email">Email Address <span class="req" aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="you@company.com"
+                  autocomplete="email"
+                  required
+                >
+                <span class="field-error" id="error-email" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="phone">Phone Number</label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="+1 (000) 000-0000"
+                  autocomplete="tel"
+                >
+                <span class="field-error" id="error-phone" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="website">Website URL <span class="optional-tag">(Optional)</span></label>
+              <input
+                type="url"
+                id="website"
+                name="website"
+                placeholder="https://yourwebsite.com"
+                autocomplete="url"
+              >
+              <span class="field-error" id="error-website" aria-live="polite"></span>
+            </div>
+
+            <fieldset class="form-fieldset">
+              <legend>Services Required <span class="req" aria-hidden="true">*</span> <span class="legend-hint">(Select all that apply)</span></legend>
+              <div class="service-checkbox-grid">
+                <label class="service-checkbox">
+                  <input type="checkbox" name="services[]" value="Digital Marketing">
+                  <span>Digital Marketing</span>
+                </label>
+                <label class="service-checkbox">
+                  <input type="checkbox" name="services[]" value="Web & Digital Experiences">
+                  <span>Web &amp; Digital Experiences</span>
+                </label>
+                <label class="service-checkbox">
+                  <input type="checkbox" name="services[]" value="Creative Design & Branding">
+                  <span>Creative Design &amp; Branding</span>
+                </label>
+                <label class="service-checkbox">
+                  <input type="checkbox" name="services[]" value="Video & Motion Production">
+                  <span>Video &amp; Motion Production</span>
+                </label>
+                <label class="service-checkbox">
+                  <input type="checkbox" name="services[]" value="Content & Communication">
+                  <span>Content &amp; Communication</span>
+                </label>
+                <label class="service-checkbox">
+                  <input type="checkbox" name="services[]" value="Full-Service Creative Partnership">
+                  <span>Full-Service Partnership</span>
+                </label>
+              </div>
+              <span class="field-error" id="error-services" aria-live="polite"></span>
+            </fieldset>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="budget">Estimated Budget <span class="req" aria-hidden="true">*</span></label>
+                <select id="budget" name="budget" required>
+                  <option value="" disabled selected>Select a budget range</option>
+                  <option value="Under $2,500">Under $2,500</option>
+                  <option value="$2,500 – $5,000">$2,500 – $5,000</option>
+                  <option value="$5,000 – $15,000">$5,000 – $15,000</option>
+                  <option value="$15,000 – $30,000">$15,000 – $30,000</option>
+                  <option value="$30,000+">$30,000+</option>
+                  <option value="Not sure yet">Not sure yet — let's discuss</option>
+                </select>
+                <span class="field-error" id="error-budget" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="timeline">Project Timeline <span class="req" aria-hidden="true">*</span></label>
+                <select id="timeline" name="timeline" required>
+                  <option value="" disabled selected>Select target timeline</option>
+                  <option value="Immediate (Within 2 weeks)">Immediate (Within 2 weeks)</option>
+                  <option value="1 – 2 months">1 – 2 months</option>
+                  <option value="3 – 6 months">3 – 6 months</option>
+                  <option value="Ongoing partnership">Ongoing partnership</option>
+                  <option value="Flexible">Flexible / Exploring options</option>
+                </select>
+                <span class="field-error" id="error-timeline" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="project_details">Project Details <span class="req" aria-hidden="true">*</span></label>
+              <textarea
+                id="project_details"
+                name="project_details"
+                rows="4"
+                placeholder="Share your goals, challenges, target audience, or anything else that helps us understand your vision..."
+                required
+              ></textarea>
+              <span class="field-error" id="error-project_details" aria-live="polite"></span>
+            </div>
+
+            <div class="form-submit-row">
+              <button type="submit" class="btn btn-dark btn-lg form-submit-btn">
+                <span>Send Project Inquiry</span>
+                <svg class="btn-arrow" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                  <path d="M3.5 8H12.5M12.5 8L8.5 4M12.5 8L8.5 12" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </button>
+              <p class="form-privacy-note">
+                Frontend preview mode — no network request is sent.
+              </p>
+            </div>
+          </form>
+
+          <!-- Frontend Success Message Panel -->
+          <div class="form-success-panel" id="form-success-panel" role="status" aria-live="polite" hidden>
+            <div class="success-badge" aria-hidden="true">
+              <svg viewBox="0 0 48 48" fill="none">
+                <circle cx="24" cy="24" r="22" fill="#C8E69B"/>
+                <path d="M15 24.5L21 30.5L33.5 18" stroke="#10251F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <h3 class="success-title">Thank you — your brief is ready.</h3>
+            <p class="success-message">
+              We appreciate you reaching out to <strong>The Feijoa</strong>. This preview confirms your inquiry passed validation cleanly without submitting over the network.
+            </p>
+            <div class="success-summary" id="success-summary"></div>
+            <button type="button" class="btn btn-dark" id="reset-inquiry-btn">
+              Submit Another Inquiry
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       SECTION 9: FOOTER
+       ========================================================= -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top-grid">
+        <div class="footer-brand-col">
+          <a href="#home" class="brand-logo footer-logo" aria-label="The Feijoa — Back to top">
+            <span class="brand-symbol" aria-hidden="true">
+              <svg viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="22" cy="22" r="20" stroke="currentColor" stroke-opacity="0.25" stroke-width="1.25"/>
+                <g transform="translate(22 22)">
+                  <path d="M0 -15 C4.2 -10.5, 4.8 -5.2, 0 -1.8 C-4.8 -5.2, -4.2 -10.5, 0 -15 Z" fill="#C8E69B"/>
+                  <path d="M0 -15 C4.2 -10.5, 4.8 -5.2, 0 -1.8 C-4.8 -5.2, -4.2 -10.5, 0 -15 Z" fill="#C8E69B" transform="rotate(72)"/>
+                  <path d="M0 -15 C4.2 -10.5, 4.8 -5.2, 0 -1.8 C-4.8 -5.2, -4.2 -10.5, 0 -15 Z" fill="#C8E69B" transform="rotate(144)"/>
+                  <path d="M0 -15 C4.2 -10.5, 4.8 -5.2, 0 -1.8 C-4.8 -5.2, -4.2 -10.5, 0 -15 Z" fill="#C8E69B" transform="rotate(216)"/>
+                  <path d="M0 -15 C4.2 -10.5, 4.8 -5.2, 0 -1.8 C-4.8 -5.2, -4.2 -10.5, 0 -15 Z" fill="#C8E69B" transform="rotate(288)"/>
+                  <circle cx="0" cy="0" r="2.2" fill="currentColor"/>
+                </g>
+              </svg>
+            </span>
+            <span class="brand-wordmark">
+              <span class="brand-name">The Feijoa</span>
+              <span class="brand-sub">Creativity Without Boundaries.</span>
+            </span>
+          </a>
+
+          <p class="footer-desc">
+            A creative digital agency combining marketing, design, technology, and storytelling to help brands grow and stand out.
+          </p>
+        </div>
+
+        <div class="footer-nav-col">
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#why-us">Why Us</a></li>
+            <li><a href="#process">Our Process</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-nav-col">
+          <h3 class="footer-heading">Services</h3>
+          <ul class="footer-links">
+            <li><a href="#service-01">Digital Marketing</a></li>
+            <li><a href="#service-02">Web &amp; Digital Experiences</a></li>
+            <li><a href="#service-03">Creative Design &amp; Branding</a></li>
+            <li><a href="#service-04">Video &amp; Motion Production</a></li>
+            <li><a href="#service-05">Content &amp; Communication</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact-col">
+          <h3 class="footer-heading">Connect</h3>
+          <ul class="footer-contact-list">
+            <li><a href="mailto:hello@thefeijoa.example">hello@thefeijoa.example</a></li>
+            <li><a href="tel:+10000000000">+1 (000) 000-0000</a></li>
+            <li><span>City, Country (Placeholder Address)</span></li>
+          </ul>
+          <div class="footer-socials" aria-label="Social Media Channels">
+            <a href="#contact" class="social-pill" aria-label="Instagram (Placeholder link)" title="Instagram — update URL before launch">Instagram</a>
+            <a href="#contact" class="social-pill" aria-label="LinkedIn (Placeholder link)" title="LinkedIn — update URL before launch">LinkedIn</a>
+            <a href="#contact" class="social-pill" aria-label="Behance (Placeholder link)" title="Behance — update URL before launch">Behance</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copy">
+          &copy; <span id="current-year">2026</span> The Feijoa. All rights reserved.
+        </p>
+        <div class="footer-legal">
+          <button type="button" class="legal-link" data-modal-target="privacy-modal">Privacy Policy</button>
+          <span aria-hidden="true">&middot;</span>
+          <button type="button" class="legal-link" data-modal-target="terms-modal">Terms &amp; Conditions</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Accessible Legal Placeholder Modals -->
+  <div class="legal-modal" id="privacy-modal" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title" hidden>
+    <div class="legal-modal-backdrop" data-modal-close></div>
+    <div class="legal-modal-dialog">
+      <div class="legal-modal-header">
+        <h2 id="privacy-modal-title">Privacy Policy (Placeholder)</h2>
+        <button type="button" class="legal-modal-close" data-modal-close aria-label="Close Privacy Policy">
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M4 4L12 12M12 4L4 12" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <div class="legal-modal-body">
+        <p>
+          This is a placeholder Privacy Policy notice for <strong>The Feijoa</strong> frontend preview. No user data is transmitted, stored, or processed by a server during this frontend-only phase.
+        </p>
+        <p>
+          Before launching the live website and connecting a backend form handler, replace this placeholder with your agency's official privacy statement detailing data collection, contact form handling, and analytics preferences.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <div class="legal-modal" id="terms-modal" role="dialog" aria-modal="true" aria-labelledby="terms-modal-title" hidden>
+    <div class="legal-modal-backdrop" data-modal-close></div>
+    <div class="legal-modal-dialog">
+      <div class="legal-modal-header">
+        <h2 id="terms-modal-title">Terms &amp; Conditions (Placeholder)</h2>
+        <button type="button" class="legal-modal-close" data-modal-close aria-label="Close Terms and Conditions">
+          <svg viewBox="0 0 16 16" fill="none" aria-hidden="true">
+            <path d="M4 4L12 12M12 4L4 12" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+      <div class="legal-modal-body">
+        <p>
+          This is a placeholder Terms &amp; Conditions notice for <strong>The Feijoa</strong> website. Content, visual marks, and design elements displayed here represent The Feijoa brand concept.
+        </p>
+        <p>
+          Update this section with your legal terms, intellectual property notices, and client engagement terms prior to production deployment.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main JavaScript -->
+  <script src="script.js" defer></script>
+</body>
+</html>

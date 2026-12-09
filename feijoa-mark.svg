@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none" aria-hidden="true">
+  <!-- Abstract five-part radial mark inspired by the internal geometry of a feijoa -->
+  <circle cx="60" cy="60" r="54" stroke="#C8E69B" stroke-width="1.5" stroke-opacity="0.35" stroke-dasharray="4 6"/>
+  <circle cx="60" cy="60" r="42" stroke="#18332D" stroke-width="1.5"/>
+  <g transform="translate(60 60)">
+    <path d="M0 -34 C9 -24, 11 -12, 0 -4 C-11 -12, -9 -24, 0 -34 Z" fill="#C8E69B"/>
+    <path d="M0 -34 C9 -24, 11 -12, 0 -4 C-11 -12, -9 -24, 0 -34 Z" fill="#C8E69B" transform="rotate(72)"/>
+    <path d="M0 -34 C9 -24, 11 -12, 0 -4 C-11 -12, -9 -24, 0 -34 Z" fill="#C8E69B" transform="rotate(144)"/>
+    <path d="M0 -34 C9 -24, 11 -12, 0 -4 C-11 -12, -9 -24, 0 -34 Z" fill="#C8E69B" transform="rotate(216)"/>
+    <path d="M0 -34 C9 -24, 11 -12, 0 -4 C-11 -12, -9 -24, 0 -34 Z" fill="#C8E69B" transform="rotate(288)"/>
+    <circle cx="0" cy="0" r="5" fill="#F5F3EA"/>
+  </g>
+</svg>
